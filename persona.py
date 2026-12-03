@@ -59,6 +59,31 @@ RESPONSES = {
         "What do you like most about your friends?",
         "Do your friends feel the same way?",
     ],
+    "soccer": [
+        "Are you actually good or just confident?",
+        "What position do you play?",
+        "Could you beat me in a penalty shootout?"
+    ],
+    "pizza": [
+        "Pizza solves everything.",
+        "What is your favorite topping?",
+        "Now I'm hungry."
+    ],
+    "sleep": [
+        "Sleeping is my favorite form of productivity.",
+        "You probably need a nap.",
+        "Who needs an alarm clock anyway?"
+    ],
+    "music": [
+        "Who is your favorite artist?",
+        "You better have a good playlist.",
+        "Music makes everything better."
+    ],
+    "fishing": [
+        "How many fish have you caught?",
+        "Don't tie your knots wrong.",
+        "Do you take pictures of the fish you catch?"
+    ],
 }
 
 DEFAULT_RESPONSES = [
