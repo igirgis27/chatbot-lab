@@ -9,7 +9,7 @@ Quit it:  type  bye
 
 from safety import check_safety   # a safety net added by your teacher. Leave it.
 
-BOT_NAME = "Dr. Byte"   # TODO 1: give your bot a name
+BOT_NAME = "Bot"   # TODO 1: give your bot a name
 
 print(f"{BOT_NAME}: Hello. Tell me what is on your mind. (type 'bye' to leave)")
 
@@ -31,6 +31,12 @@ while True:
         print(f"{BOT_NAME}: I am sorry to hear that. Why do you feel sad?")
     elif "school" in user_input:
         print(f"{BOT_NAME}: Tell me more about school.")
+        elif "soccer" in user_input or "football" in user_input:
+        print(f"{BOT_NAME}: Are you actually good or just confident?")
+    elif "pizza" in user_input:
+        print(f"{BOT_NAME}: Pizza is good.")
+    elif "sleep" in user_input:
+        print(f"{BOT_NAME}: Sleeping is good when your tired.")
     # TODO 2: add at least 3 more `elif` rules about topics YOU choose.
     # TODO 3: make one of your rules react to TWO different words (use `or`).
     else:
