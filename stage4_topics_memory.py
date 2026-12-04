@@ -37,12 +37,13 @@ def find_topic(words):
 # B. Reflection
 # ---------------------------------------------------------------------------
 def reflect(words):
-    """Swap perspective: ['i', 'am', 'sad'] -> 'you are sad'."""
-    # TODO 1: Right now this just glues the words back together unchanged.
-    #   Build a new list called `swapped`. For each word: if it is a key in
-    #   REFLECTIONS, add REFLECTIONS[word]; otherwise add the word itself.
-    #   Then return " ".join(swapped).
-    return " ".join(words)
+    swapped = []
+    for word in words:
+        if word in REFLECTIONS:
+            swapped.append(REFLECTIONS[word])
+        else:
+            swapped.append(word)
+    return " ".join(swapped)
 
 
 # ---------------------------------------------------------------------------

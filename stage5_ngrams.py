@@ -23,7 +23,7 @@ from stage2_word_lists import clean_words
 from stage3_important_word import find_important_word
 from stage4_topics_memory import find_topic, get_reply as rules_reply
 
-N = 2   # TODO 3: change to 3 (trigrams). What happens to the sentences?
+N = 3   # TODO 3: change to 3 (trigrams). What happens to the sentences?
 
 
 def load_corpus(path="corpus.txt"):

@@ -12,6 +12,7 @@ Plan:
 Run it:   python stage3_important_word.py
 """
 
+from operator import index
 import random
 
 from chat_loop import run_chat
@@ -20,6 +21,7 @@ from stage2_word_lists import clean_words   # reuse your Stage 2 function!
 
 
 def find_important_word(words):
+
     """Return the most important word in the list, or None if there is none.
 
     VERSION 1 (works now): the first word that is not a boring stop word.
@@ -60,7 +62,10 @@ def get_reply(user_input):
 if __name__ == "__main__":
     run_chat(get_reply)
 
-
+def riff_on(word):
+    """Return a random template with {word} filled in."""
+    template = random.choice(RIFF_TEMPLATES)
+    return template.format(word=word)
 # ---------------------------------------------------------------------------
 # YOUR TURN
 # ---------------------------------------------------------------------------

@@ -12,7 +12,7 @@ Other files borrow this data with an import, like:
 # ---------------------------------------------------------------------------
 # BASICS
 # ---------------------------------------------------------------------------
-BOT_NAME = "Dr. Byte"  # TODO: rename your bot!
+BOT_NAME = "Bot"  # TODO: rename your bot!
 
 GREETING = "Hello, I am {name}. Tell me what is on your mind."
 FAREWELL = "Goodbye. It was nice talking with you."
@@ -84,6 +84,30 @@ RESPONSES = {
         "Don't tie your knots wrong.",
         "Do you take pictures of the fish you catch?"
     ],
+"animals": [
+    "animals", "dog", "cat", "puppy",
+    "kitten", "horse", "rabbit", "bird"
+],
+
+"travel": [
+    "travel", "vacation", "airport", "plane",
+    "hotel", "beach", "trip", "passport"
+],
+
+"movies": [
+    "movies", "film", "actor", "actress",
+    "cinema", "director", "scene", "theater"
+],
+
+"technology": [
+    "technology", "computer", "laptop", "phone",
+    "internet", "software", "keyboard", "robot"
+],
+
+"weather": [
+    "weather", "rain", "snow", "sunny",
+    "cloudy", "storm", "wind", "temperature"
+],
 }
 
 DEFAULT_RESPONSES = [
@@ -107,6 +131,10 @@ STOP_WORDS = {
     "have", "has", "had", "will", "would", "can", "could", "just", "very",
     "really", "not", "no", "yes", "like", "get", "got", "im", "dont", "its",
     "what", "when", "why", "how", "who", "there", "here", "then", "than",
+    "really", "actually", "basically", "literally",
+    "probably", "definitely", "usually", "honestly",
+    "somewhat", "very", "quite", "just", "also",
+    "sometimes", "especially",
 }
 
 RIFF_TEMPLATES = [
@@ -116,6 +144,16 @@ RIFF_TEMPLATES = [
     "What comes to mind when you think about {word}?",
     "Let's talk about {word}. What happened?",
     "Is {word} something you think about often?",
+        "What is so special about {word}?",
+    "On a scale of 1 to 10, how overrated is {word}?",
+    "Are we seriously talking about {word} right now?",
+    "What's the deal with {word}?",
+    "Of all things, why {word}?",
+        "Why is {word} living rent-free in your head?",
+    "Should I be concerned about your obsession with {word}?",
+    "Interesting choice. Tell me more about {word}.",
+    "And what exactly are we supposed to do about {word}?",
+    "I wasn't expecting {word}, but here we are.",
 ]
 
 # ---------------------------------------------------------------------------
@@ -137,12 +175,12 @@ REFLECTIONS = {
 # This is a hand-made version of "words that mean similar things".
 # TODO: add more words to every group, and add groups for your new topics.
 TOPIC_GROUPS = {
-    "family": ["family", "mom", "mother", "dad", "father", "parents", "sister", "brother"],
-    "school": ["school", "homework", "teacher", "class", "test", "exam", "grade", "grades"],
-    "sports": ["sports", "wrestling", "soccer", "football", "practice", "game", "team", "coach"],
+    "family":["family", "mom", "mother", "dad", "father", "parents", "sister", "brother", "siblings", "grandma", "grandpa", "aunt", "uncle", "cousin"],
+    "school":["school", "homework", "teacher", "class", "test", "exam", "grade", "grades"],
+    "sports":["sports", "wrestling", "soccer", "football", "practice", "game", "team", "coach"],
     "sad": ["sad", "unhappy", "upset", "down", "gloomy", "miserable"],
     "happy": ["happy", "excited", "glad", "cheerful", "thrilled"],
     "computer": ["computer", "code", "coding", "python", "laptop", "program", "robot"],
     "food": ["food", "pizza", "hungry", "dinner", "lunch", "snack", "cooking"],
     "friends": ["friends", "friend", "buddy", "classmates"],
-}
+    }

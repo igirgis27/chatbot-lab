@@ -27,12 +27,15 @@ def get_reply(user_input):
     """The bot's brain: take the user's text, return a reply (a string)."""
     words = clean_words(user_input)
 
+    topics = []
+
     for word in words:
         if word in RESPONSES:
-            return random.choice(RESPONSES[word])
-            # TODO 2: What if the user mentions TWO topics ("school and sports")?
-            # Right now the bot only answers the FIRST one. Could you collect
-            # all the topics in a list instead, and then pick one at random?
+            topics.append(word)
+
+    if topics:
+        chosen_topic = random.choice(topics)
+        return random.choice(RESPONSES[chosen_topic])
 
     return random.choice(DEFAULT_RESPONSES)
 

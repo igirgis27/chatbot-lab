@@ -31,11 +31,11 @@ while True:
         print(f"{BOT_NAME}: I am sorry to hear that. Why do you feel sad?")
     elif "school" in user_input:
         print(f"{BOT_NAME}: Tell me more about school.")
-        elif "soccer" in user_input or "football" in user_input:
+    elif "soccer" in user_input or "football" in user_input:
         print(f"{BOT_NAME}: Are you actually good or just confident?")
-    elif "pizza" in user_input:
-        print(f"{BOT_NAME}: Pizza is good.")
-    elif "sleep" in user_input:
+    elif "hungry" in user_input:
+        print(f"{BOT_NAME}: have some food.")
+    elif "sleepy" in user_input:
         print(f"{BOT_NAME}: Sleeping is good when your tired.")
     # TODO 2: add at least 3 more `elif` rules about topics YOU choose.
     # TODO 3: make one of your rules react to TWO different words (use `or`).
